@@ -9,9 +9,8 @@ Research Associate at the University of Delaware, working in scientific machine 
   Classical solvers answer each new problem by iterating from scratch; we train models that learn
   the solution map for semilinear elliptic PDEs and solve new instances in a single forward pass.
   The research code lives in a private repo until publication (manuscript in preparation).
-- **LLM serving & benchmarking** with Dr. Sunita Chandrasekaran's group (Computer & Information
-  Sciences). Benchmarking inference and serving performance on NVIDIA DGX hardware for an
-  on-premise assistant the university is building.
+- Working on high-precision PINNs for singularity formation in the 2D Boussinesq equations, a model
+  problem for blow-up in 3D Euler and Navier–Stokes. (Advisor: Dr. Yixiang Deng)
 
 ## What I'm reading
 
